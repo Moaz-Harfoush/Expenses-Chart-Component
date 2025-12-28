@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f7e9dc;
+}
+
+.container {
+    max-width: 400px;
+    width: 100%;
+}
+
+.header, .summary {
+    width: 100%;
+    height: 80px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header {
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    background-color: #ec755d;
+    color: white;
+}
+
+.balance-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.balance-info p {
+    font-size: 14px;
+    margin-bottom: 5px
+}
+
+.balance-info h2 {
+    font-size: 20px;
+}
+
+.logo-circle {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.circle-outline, .circle-fill {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.circle-outline {
+    border: 2px solid white;
+    background: transparent;
+    position: relative;
+    z-index: 2;
+}
+
+.circle-fill {
+    background-color: rgba(0, 0, 0, 0.719);
+    position: relative;
+    left: -15px; 
+}
+
+.chart-section {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.chart-section h2 {
+    color: #492b14;
+    margin-bottom: 20px;
+}
+
+.chart-bars {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    height: 180px;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.bar {
+    width: 35px;
+    background-color: #ec755d;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    transition: 0.5s;
+}
+
+.bar:hover {
+    cursor: pointer;
+    opacity: .8;
+}
+
+.bar span {
+    position: absolute;
+    bottom: -25px;
+    color: #9e9e9e;
+    font-size: 12px;
+    width: 35px;
+    text-align: center;
+}
+
+.tooltip-box {
+    position: absolute;
+    top: -40px;
+    background-color: #392316;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    display: none;
+}
+
+hr {
+    border: none;         
+    height: 2px;          
+    background-color: #f8d9bc; 
+    margin-bottom: 20px;
+}
+
+.summary .balance-info p, .summary .comparison p {
+    color: #adadad;
+    font-size: 14px;
+}
+
+.summary .balance-info h4, .summary .comparison h4 {
+    color: #492b14;
+}
+
+.summary .balance-info h4 {
+    font-size: 30px;
+}
+
+.summary .comparison {
+    text-align: right;
+}
+
+.summary .comparison h4 {
+    margin-bottom: 3px;
+}
+
+@media (max-width: 360px) {
+    .container {
+        width: 85%;
+    }
+    .bar {
+        width: 25px;
+        margin-left: 7px;
+    }
+    h2, .summary .balance-info h4,
+    .summary .comparison h4 {
+        font-size: 14px;
+    }
+    .summary {
+        font-size: 18px;
+    }
+}
